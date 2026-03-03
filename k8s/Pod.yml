@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: k8s-fullstack-pods
+  labels:
+    app: k8s-fullstack
+
+spec:
+  containers:
+  - name: frontend-app
+    image: <username>/k8s-fullstack-frontend:latest
+    ports:
+    - containerPort: 80
+
+  - name: backend-app
+    image: <username>/k8s-fullstack-backend:latest
+    ports:
+    - containerPort: 5000
